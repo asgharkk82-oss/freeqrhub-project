@@ -92,6 +92,136 @@ export function GeneratorPreviewSection() {
               <p className="mt-4 text-sm font-medium text-secondary-500">Live preview updates instantly</p>
             </motion.div>
           </div>
+            </div>
+
+        <div className="mx-auto mt-14 max-w-5xl">
+          <h3 className="text-center text-xl font-semibold text-secondary-900">
+            Explore All QR Code Generators
+          </h3>
+          <p className="mx-auto mt-2 max-w-2xl text-center text-sm text-secondary-500">
+            Create free QR codes for websites, WiFi, email, social media, payments and more.
+          </p>
+
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <Link
+              to="/url-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              URL QR Code Generator
+            </Link>
+
+            <Link
+              to="/text-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Text QR Code Generator
+            </Link>
+
+            <Link
+              to="/email-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Email QR Code Generator
+            </Link>
+
+            <Link
+              to="/phone-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Phone QR Code Generator
+            </Link>
+
+            <Link
+              to="/sms-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              SMS QR Code Generator
+            </Link>
+
+            <Link
+              to="/wifi-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              WiFi QR Code Generator
+            </Link>
+
+            <Link
+              to="/vcard-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              vCard QR Code Generator
+            </Link>
+
+            <Link
+              to="/location-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Location QR Code Generator
+            </Link>
+
+            <Link
+              to="/instagram-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Instagram QR Code Generator
+            </Link>
+
+            <Link
+              to="/facebook-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Facebook QR Code Generator
+            </Link>
+
+            <Link
+              to="/whatsapp-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              WhatsApp QR Code Generator
+            </Link>
+
+            <Link
+              to="/youtube-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              YouTube QR Code Generator
+            </Link>
+
+            <Link
+              to="/tiktok-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              TikTok QR Code Generator
+            </Link>
+
+            <Link
+              to="/linkedin-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              LinkedIn QR Code Generator
+            </Link>
+
+            <Link
+              to="/twitter-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              X / Twitter QR Code Generator
+            </Link>
+
+            <Link
+              to="/pinterest-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Pinterest QR Code Generator
+            </Link>
+
+            <Link
+              to="/payment-qr-code-generator"
+              className="rounded-xl border border-secondary-200 bg-white p-4 text-sm font-semibold text-secondary-700 transition-colors hover:border-primary-300 hover:text-primary-700"
+            >
+              Payment QR Code Generator
+            </Link>
+          </div>
         </div>
       </div>
     </section>
